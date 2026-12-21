@@ -36,11 +36,11 @@ The objective of this project is to analyze loan data and develop an interactive
 
 ## Dashboard
 
-![Loan Dashboard](Dashboard-Screenshots/Loan-Dashboard.webp)
+![Loan Dashboard](Dashboard-Screenshots/Loan-Dashboard.png)
 
 ## Data Model
 
-![Data Model](Dashboard-Screenshots/Data Model.png)
+![Data Model](Dashboard-Screenshots/Data-Model.png)
 
 ## Key Business Insights
 - Hernandezhaven recorded the highest total loan value among branches.
